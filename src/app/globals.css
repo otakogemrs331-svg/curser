@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-forest text-cream antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold/30 text-cream;
+  }
+}
+
+@layer components {
+  .luxury-transition {
+    @apply transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-gold bg-gold/10 px-6 py-3 font-serif text-sm uppercase tracking-widest text-gold luxury-transition hover:bg-gold hover:text-forest focus:outline-none focus:ring-2 focus:ring-gold/50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-cream/20 bg-transparent px-6 py-3 font-serif text-sm uppercase tracking-widest text-cream luxury-transition hover:border-gold hover:text-gold focus:outline-none focus:ring-2 focus:ring-gold/30;
+  }
+
+  .card-luxury {
+    @apply rounded-sm border border-cream/10 bg-forest-light/50 p-6 backdrop-blur-sm luxury-transition hover:border-gold/40;
+  }
+
+  .input-luxury {
+    @apply w-full rounded-sm border border-cream/20 bg-forest-dark/50 px-4 py-3 text-cream placeholder:text-cream-muted luxury-transition focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold/30;
+  }
+
+  .label-luxury {
+    @apply mb-2 block font-serif text-xs uppercase tracking-widest text-gold;
+  }
+
+  .heading-display {
+    @apply font-serif text-4xl font-light tracking-wide text-cream md:text-5xl lg:text-6xl;
+  }
+
+  .heading-section {
+    @apply font-serif text-2xl font-light tracking-wide text-gold md:text-3xl;
+  }
+
+  .text-body {
+    @apply leading-relaxed text-cream/90;
+  }
+
+  .link-luxury {
+    @apply text-cream/80 luxury-transition hover:text-gold;
+  }
+}
